@@ -10,10 +10,10 @@ Utilisation de Contour comme gateway , reverse-proxy et Loadbalancer. Déja inst
 
 ## Etapes à suivre
 
-Créer route / vers l'application nginx avec un dns local nginx.test.local exposé via une ip externe du cluster
+Créer route / vers l'application nginx avec un dns local `nginx.test.local` exposé via une ip externe du cluster
 
 ```
 kubectl apply -f httproute.yaml -n exo2
 ```
 
-Créer une entrée dns local sur le poste local.
+Créer une entrée dns local sur le poste local et tester d'y accéder

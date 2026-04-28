@@ -12,7 +12,7 @@ Création d'un namespace exo2:
 kubectl create namespace exo2
 ```
 
-Création du deployment à l'aide du fichier deployment.yaml dans le namespace exo2:
+Création du deployment à l'aide du fichier deployment.yaml dans le namespace `exo2`:
 ```
 kubectl apply -f deployment.yaml -n exo2
 
@@ -25,7 +25,7 @@ kubectl get pods -n exo2
 
 ```
 
-Création du service de type clusterIP pour accéder à ces pods:
+Création du service de type `clusterIP` pour accéder à ces pods:
 ```
 kubectl apply -f service.yaml -n exo2
 ```
