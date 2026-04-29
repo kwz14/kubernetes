@@ -22,16 +22,23 @@ Vérifié le status du pod:
 ```
 kubectl get pods -n exo1
 
+# ou bien avec k9s dans le bon namespace avec les raccourcis
+k9s -> `:namespace exo1` -> `:pod`
+
 ```
 
 Description du pod déployé, Observation de l'image deployée, des évènements ...
 ```
 kubectl describe pod nginx-pod
+
+# avec k9s, dans la vue pod, utiliser le raccourci `d`.
 ```
 
 Obtenir un shell pou le containeur:
 ```
 kubectl exec -it nginx-pod -- /bin/bash
+
+# avec k9s, dans la vue pod, utiliser `s`
 ```
 
 Suppression du pod
